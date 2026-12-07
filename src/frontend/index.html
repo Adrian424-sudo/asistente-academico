@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asistente Virtual Académico</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app__header">
+      <h1>Asistente Virtual Académico</h1>
+      <p>Consulta materias, horarios, trámites y servicios escolares</p>
+    </header>
+
+    <section class="quick-actions" aria-label="Consultas rápidas">
+      <button type="button" data-prompt="¿Cuáles son los horarios de servicios escolares?">Horarios escolares</button>
+      <button type="button" data-prompt="¿Qué materias hay y en qué horario?">Materias y horarios</button>
+      <button type="button" data-prompt="¿Cómo solicito una constancia de estudios?">Constancia</button>
+      <button type="button" data-prompt="¿Dónde consulto mi kárdex?">Kárdex</button>
+    </section>
+
+    <section id="chat" class="chat" aria-live="polite">
+      <div class="msg msg--bot">
+        Hola, soy tu asistente académico. Pregúntame sobre materias, horarios, reinscripción o servicios escolares.
+      </div>
+    </section>
+
+    <form id="chat-form" class="chat-form">
+      <input
+        id="mensaje-input"
+        type="text"
+        placeholder="Escribe tu consulta académica..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit" id="enviar-btn">Enviar</button>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

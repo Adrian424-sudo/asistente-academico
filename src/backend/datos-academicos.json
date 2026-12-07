@@ -1,0 +1,46 @@
+{
+  "institucion": "Instituto Tecnológico Superior (Ejemplo Académico)",
+  "servicios_escolares": {
+    "horario_atencion": "Lunes a viernes de 09:00 a 15:00 hrs y de 16:00 a 19:00 hrs en ventanilla del Edificio A.",
+    "constancia_estudios": "Se solicita en el portal escolar con matrícula vigente; tiempo de entrega de 24 a 48 horas hábiles.",
+    "reinscripcion": "Se realiza en línea durante la primera semana de agosto (semestre agosto-diciembre) y última semana de enero (semestre enero-junio). Requiere no tener adeudos en biblioteca ni control escolar.",
+    "baja_temporal": "Trámite presencial en Servicios Escolares dentro de las primeras 4 semanas del semestre con formato firmado por el tutor académico."
+  },
+  "materias_ejemplo": [
+    {
+      "clave": "IA-401",
+      "nombre": "Inteligencia Artificial Aplicada",
+      "horario": "Lunes y miércoles de 10:00 a 12:00 hrs",
+      "aula": "Laboratorio de Cómputo 3",
+      "requisitos": "Haber aprobado Estructura de Datos y Probabilidad y Estadística."
+    },
+    {
+      "clave": "DW-305",
+      "nombre": "Desarrollo Web Full-Stack",
+      "horario": "Martes y jueves de 12:00 a 14:00 hrs",
+      "aula": "Aula B-12",
+      "requisitos": "Bases de Datos Relacionales y Programación Orientada a Objetos."
+    },
+    {
+      "clave": "BD-204",
+      "nombre": "Administración de Bases de Datos",
+      "horario": "Viernes de 09:00 a 13:00 hrs",
+      "aula": "Laboratorio de Cómputo 1",
+      "requisitos": "Fundamentos de Bases de Datos."
+    }
+  ],
+  "preguntas_frecuentes": [
+    {
+      "pregunta": "¿Dónde consulto mi kárdex o calificaciones?",
+      "respuesta": "En el Sistema Integral de Información (SII) usando tu número de control y contraseña institucional, en la sección 'Historial Académico'."
+    },
+    {
+      "pregunta": "¿Cuál es la calificación mínima aprobatoria?",
+      "respuesta": "La calificación mínima aprobatoria es 70 en escala de 0 a 100, con al menos 80% de asistencia en el curso."
+    },
+    {
+      "pregunta": "¿Cómo tramito mi credencial estudiantil?",
+      "respuesta": "Acude a Servicios Escolares con identificación oficial, comprobante de inscripción vigente y fotografía digital fondo blanco."
+    }
+  ]
+}

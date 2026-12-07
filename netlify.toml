@@ -1,0 +1,8 @@
+[build]
+  # Carpeta con el HTML, CSS y JS que se publica
+  publish = "src/frontend"
+  # Carpeta donde viven las funciones (el "backend" en Netlify)
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
